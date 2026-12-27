@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+    <packageId>keitetsu.KeitetsuQoL</packageId>
+    <name>Keitetsu's QoL (1.7)</name>
+    <author>keitetsu (stotzem)</author>
+    <modVersion>0.1.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+    </loadAfter>
+    <description>Small quality-of-life features bundled into one personal mod. Adds a "Continue" button to the main menu that loads the most recent save. Every feature can be switched off in the mod settings.</description>
+</ModMetaData>

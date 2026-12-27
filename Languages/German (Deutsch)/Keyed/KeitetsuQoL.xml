@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <KeitetsuQoL_SettingsCategory>Keitetsu's QoL</KeitetsuQoL_SettingsCategory>
+
+    <KeitetsuQoL_continueButton>Fortsetzen-Knopf</KeitetsuQoL_continueButton>
+    <KeitetsuQoL_continueButton_Desc>Ergänzt das Hauptmenü um einen Knopf, der den neuesten Spielstand lädt, auch automatische Speicherstände.</KeitetsuQoL_continueButton_Desc>
+    <KeitetsuQoL_Continue>Fortsetzen</KeitetsuQoL_Continue>
+</LanguageData>
