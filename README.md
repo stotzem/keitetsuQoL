@@ -1,9 +1,9 @@
-# Keitetsu's QoL
+# keitetsu's QoL
 
 A RimWorld 1.7 mod that bundles small quality-of-life features from many different mods into one
 personal mod. Requires [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077).
 Every feature is on by default and can be switched off under
-**Options → Mod settings → Keitetsu's QoL**; changes take effect immediately.
+**Options → Mod settings → keitetsu's QoL**; changes take effect immediately.
 
 | Feature | What it does |
 |---|---|

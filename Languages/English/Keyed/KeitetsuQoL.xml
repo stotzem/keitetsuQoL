@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-    <KeitetsuQoL_SettingsCategory>Keitetsu's QoL</KeitetsuQoL_SettingsCategory>
+    <KeitetsuQoL_SettingsCategory>keitetsu's QoL</KeitetsuQoL_SettingsCategory>
 
     <KeitetsuQoL_continueButton>Continue button</KeitetsuQoL_continueButton>
     <KeitetsuQoL_continueButton_Desc>Adds a button to the main menu that loads the most recent save, including autosaves.</KeitetsuQoL_continueButton_Desc>
