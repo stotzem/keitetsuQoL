@@ -5,4 +5,23 @@
     <KeitetsuQoL_continueButton>Continue button</KeitetsuQoL_continueButton>
     <KeitetsuQoL_continueButton_Desc>Adds a button to the main menu that loads the most recent save, including autosaves.</KeitetsuQoL_continueButton_Desc>
     <KeitetsuQoL_Continue>Continue</KeitetsuQoL_Continue>
+
+    <KeitetsuQoL_saveCompression>Compress saved games</KeitetsuQoL_saveCompression>
+    <KeitetsuQoL_saveCompression_Desc>Makes new saves much smaller. Compressed saves can always be loaded while this mod is active, even with this setting off.\n\nThe game cannot load them without this mod. Before removing the mod, switch this off and decompress your saves with the icon in the load dialog.</KeitetsuQoL_saveCompression_Desc>
+    <KeitetsuQoL_CompressionLevel_Fastest>Fast compression</KeitetsuQoL_CompressionLevel_Fastest>
+    <KeitetsuQoL_CompressionLevel_Fastest_Desc>Saving takes hardly any longer. Makes sense if the game pauses too long on autosaves, for example with a very large colony or a slow computer.\n\nApplies to new saves and to saves you compress in the load dialog. Saves that are already compressed stay as they are until they are saved again.</KeitetsuQoL_CompressionLevel_Fastest_Desc>
+    <KeitetsuQoL_CompressionLevel_Optimal>Strong compression (recommended)</KeitetsuQoL_CompressionLevel_Optimal>
+    <KeitetsuQoL_CompressionLevel_Optimal_Desc>Saves are about a third smaller than with fast compression, but saving takes slightly longer. The best choice for most games.\n\nApplies to new saves and to saves you compress in the load dialog. Saves that are already compressed stay as they are until they are saved again.</KeitetsuQoL_CompressionLevel_Optimal_Desc>
+    <KeitetsuQoL_CompressionLevel_SmallestSize>Maximum compression</KeitetsuQoL_CompressionLevel_SmallestSize>
+    <KeitetsuQoL_CompressionLevel_SmallestSize_Desc>Saves are barely smaller than with strong compression, but writing the file takes about twice as long. Only worth it if every megabyte counts.\n\nApplies to new saves and to saves you compress in the load dialog. Saves that are already compressed stay as they are until they are saved again.</KeitetsuQoL_CompressionLevel_SmallestSize_Desc>
+    <KeitetsuQoL_SaveCompressed>Compressed ({0})\n\nClick to change this.</KeitetsuQoL_SaveCompressed>
+    <KeitetsuQoL_SaveUncompressed>Not compressed ({0})\n\nClick to change this.</KeitetsuQoL_SaveUncompressed>
+    <KeitetsuQoL_CompressSave>Compress this save</KeitetsuQoL_CompressSave>
+    <KeitetsuQoL_DecompressSave>Decompress this save</KeitetsuQoL_DecompressSave>
+    <KeitetsuQoL_CompressAll>Compress all uncompressed saves ({0})</KeitetsuQoL_CompressAll>
+    <KeitetsuQoL_DecompressAll>Decompress all compressed saves ({0})</KeitetsuQoL_DecompressAll>
+    <KeitetsuQoL_ConvertingSaves>Converting saves</KeitetsuQoL_ConvertingSaves>
+    <KeitetsuQoL_CompressedSaves>Saves compressed: {0} ({1} → {2})</KeitetsuQoL_CompressedSaves>
+    <KeitetsuQoL_DecompressedSaves>Saves decompressed: {0} ({1} → {2})</KeitetsuQoL_DecompressedSaves>
+    <KeitetsuQoL_ConvertFailed>Could not convert these saves, they are unchanged: {0}. See the log for details.</KeitetsuQoL_ConvertFailed>
 </LanguageData>

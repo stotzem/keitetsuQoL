@@ -1,0 +1,51 @@
+Kleine Komfortfunktionen aus vielen verschiedenen Mods, gebündelt in einer eigenen, persönlichen Mod.
+Jede Funktion ist anfangs an und lässt sich in den Mod-Einstellungen ausschalten.
+
+[h2]So funktioniert's[/h2]
+[h3]Hauptmenü[/h3]
+[list]
+[*][b]Fortsetzen-Knopf[/b]
+Lädt deinen neuesten Spielstand mit einem Klick, auch automatische Speicherstände. Der Tooltip zeigt Name und Datum.
+[/list]
+[h3]Spielstände[/h3]
+[list]
+[*][b]Komprimierte Spielstände[/b]
+Neue Spielstände brauchen deutlich weniger Platz. Im Test schrumpfte ein Spielstand von 36 MB auf etwa 6 MB.
+[*][b]Kompressionsstufe[/b]
+Wähle zwischen schneller, starker und maximaler Kompression. Die starke ist voreingestellt und für die meisten Spiele die beste Wahl.
+[*][b]Symbol beim Speichern und Laden[/b]
+Zeigt bei jedem Spielstand, ob er komprimiert ist und wie groß er ist
+[*][b]Vorhandene Spielstände umwandeln[/b]
+Klicke auf das Symbol, um einen oder alle Spielstände zu komprimieren oder zu dekomprimieren. Ein Spielstand wird erst ersetzt, wenn die neue Datei geprüft ist.
+[/list]
+
+[h2]Bevor du die Mod entfernst[/h2]
+Ohne diese Mod kann das Spiel komprimierte Spielstände nicht laden. Mach deshalb vorher Folgendes:
+[olist]
+[*]Schalte [b]Spielstände komprimieren[/b] in den Mod-Einstellungen aus.
+[*]Klicke im Laden-Fenster auf das Symbol eines Spielstands und dekomprimiere alle Spielstände.
+[/olist]
+
+[h2]Kompatibilität[/h2]
+[list]
+[*]RimWorld 1.7
+[*]Benötigt [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
+[*]Kein neuer Spielstand nötig
+[*]Der Fortsetzen-Knopf ist von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3195912079]Continue Button[/url] von phoenix inspiriert. Nutze nicht beide gleichzeitig.
+[*]Die Kompression ist von Savegame Compressor von Revolus inspiriert, fortgeführt von Mlie als [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3413768309]Savegame Compressor (Continued)[/url]. Nutze nicht beide gleichzeitig. Damit gespeicherte Spielstände lassen sich laden.
+[/list]
+
+[h2]Übersetzungen[/h2]
+[list]
+[*]Englisch
+[*]Deutsch (von mir)
+[/list]
+Übersetzungen in weitere Sprachen sind willkommen.
+Eröffne einfach einen Pull Request auf GitHub!
+
+[h2]Mitmachen[/h2]
+Fehlerberichte, Ideen und Pull Requests sind auf [url=https://github.com/stotzem/keitetsuQoL]GitHub[/url] willkommen, oder schreib unten einen Kommentar.
+
+Lizenz: MIT. Du darfst die Mod frei verwenden, verändern und weitergeben, solange du die Urheber nennst.
+
+[url=https://github.com/stotzem/keitetsuQoL]GitHub-Repository / Quellcode[/url]

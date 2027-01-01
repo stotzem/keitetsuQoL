@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Preview image of the mod.
+    To render it to About/Preview.png, install rsvg-convert (part of librsvg) and the font
+    "Noto Sans", then run this in the mod folder:
+        rsvg-convert -w 640 -h 360 -o About/Preview.png Preview.svg
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+    <style>
+        .paper { fill: #14504f; }
+        .block { fill: #0d3433; }
+        .tagline { fill: #7fd0b4; font: 500 38px "Noto Sans"; }
+        .title { fill: #ffffff; font: 900 94px "Noto Sans"; }
+        .label { fill: #eaf4fb; font: 500 34px "Noto Sans"; }
+        .line, .thin, .hidden, .axis, .frame { fill: none; stroke: #eaf4fb; stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
+        .frame { stroke-width: 4; stroke-linejoin: miter; }
+        .thin { stroke-width: 3; opacity: 0.7; }
+        .hidden { stroke-dasharray: 18 14; opacity: 0.8; }
+        .axis { stroke-width: 3; stroke-dasharray: 26 10 6 10; opacity: 0.5; }
+    </style>
+    <defs>
+        <pattern id="fine" width="32" height="32" patternUnits="userSpaceOnUse">
+            <path d="M0,0 H32 M0,0 V32" stroke="#eaf4fb" stroke-width="3" opacity="0.1"/>
+        </pattern>
+        <pattern id="coarse" width="160" height="160" patternUnits="userSpaceOnUse">
+            <path d="M0,0 H160 M0,0 V160" stroke="#eaf4fb" stroke-width="6" opacity="0.1"/>
+        </pattern>
+    </defs>
+
+    <!-- Paper and title block: the same in every mod -->
+    <rect class="paper" width="1280" height="720"/>
+    <rect width="1280" height="720" fill="url(#fine)"/>
+    <rect width="1280" height="720" fill="url(#coarse)"/>
+    <rect class="block" x="24" y="510" width="1232" height="186"/>
+    <path class="frame" d="M24,24 H1256 V696 H24 Z M24,510 H1256 M985,510 V696"/>
+
+    <!-- Title: at most 890 px wide, reduce the font size of long names -->
+    <text class="title" x="60" y="622">keitetsu’s QoL</text>
+    <text class="tagline" x="62" y="676">Quality of life</text>
+
+    <!-- Drawing: inside x 60-1220, y 50-485 -->
+    <g id="drawing">
+        <circle class="thin" stroke-dasharray="14 14" cx="640" cy="268" r="196"/>
+        <path class="axis" d="M340,268 H428 M852,268 H940"/>
+        <g transform="translate(640,268) scale(1.45)">
+            <path class="line" style="stroke-width: 4.4" d="M-88,-10 H-48 V80 H-88 Z"/>
+            <path class="line" style="stroke-width: 4.4" d="M-48,0 L-12,-44 L-6,-84 Q-2,-98 14,-92 Q32,-84 26,-56 L18,-24 H70 Q90,-22 88,-4 Q86,10 74,12 Q88,20 82,34 Q78,44 66,44 Q76,54 68,66 Q62,74 50,74 H-14 Q-30,74 -48,64"/>
+        </g>
+    </g>
+
+    <!-- Symbol: inside a circle with radius 66 -->
+    <g id="symbol" transform="translate(1120,603)">
+        <circle class="line" r="66"/>
+        <g transform="scale(0.42)">
+            <path class="line" style="stroke-width: 12" d="M-88,-10 H-48 V80 H-88 Z"/>
+            <path class="line" style="stroke-width: 12" d="M-48,0 L-12,-44 L-6,-84 Q-2,-98 14,-92 Q32,-84 26,-56 L18,-24 H70 Q90,-22 88,-4 Q86,10 74,12 Q88,20 82,34 Q78,44 66,44 Q76,54 68,66 Q62,74 50,74 H-14 Q-30,74 -48,64"/>
+        </g>
+    </g>
+</svg>

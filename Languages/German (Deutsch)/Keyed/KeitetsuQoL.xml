@@ -5,4 +5,23 @@
     <KeitetsuQoL_continueButton>Fortsetzen-Knopf</KeitetsuQoL_continueButton>
     <KeitetsuQoL_continueButton_Desc>Ergänzt das Hauptmenü um einen Knopf, der den neuesten Spielstand lädt, auch automatische Speicherstände.</KeitetsuQoL_continueButton_Desc>
     <KeitetsuQoL_Continue>Fortsetzen</KeitetsuQoL_Continue>
+
+    <KeitetsuQoL_saveCompression>Spielstände komprimieren</KeitetsuQoL_saveCompression>
+    <KeitetsuQoL_saveCompression_Desc>Macht neue Spielstände deutlich kleiner. Solange diese Mod aktiv ist, lassen sich komprimierte Spielstände immer laden, auch wenn diese Einstellung aus ist.\n\nOhne diese Mod kann das Spiel sie nicht laden. Schalte die Einstellung aus und dekomprimiere deine Spielstände über das Symbol im Laden-Fenster, bevor du die Mod entfernst.</KeitetsuQoL_saveCompression_Desc>
+    <KeitetsuQoL_CompressionLevel_Fastest>Schnelle Kompression</KeitetsuQoL_CompressionLevel_Fastest>
+    <KeitetsuQoL_CompressionLevel_Fastest_Desc>Das Speichern dauert kaum länger. Sinnvoll, wenn das Spiel beim automatischen Speichern zu lange stockt, zum Beispiel bei einer sehr großen Kolonie oder einem langsamen Computer.\n\nGilt für neue Spielstände und für solche, die du im Laden-Fenster komprimierst. Bereits komprimierte Spielstände bleiben, wie sie sind, bis sie neu gespeichert werden.</KeitetsuQoL_CompressionLevel_Fastest_Desc>
+    <KeitetsuQoL_CompressionLevel_Optimal>Starke Kompression (empfohlen)</KeitetsuQoL_CompressionLevel_Optimal>
+    <KeitetsuQoL_CompressionLevel_Optimal_Desc>Spielstände werden etwa ein Drittel kleiner als bei schneller Kompression, das Speichern dauert aber etwas länger. Für die meisten Spiele die beste Wahl.\n\nGilt für neue Spielstände und für solche, die du im Laden-Fenster komprimierst. Bereits komprimierte Spielstände bleiben, wie sie sind, bis sie neu gespeichert werden.</KeitetsuQoL_CompressionLevel_Optimal_Desc>
+    <KeitetsuQoL_CompressionLevel_SmallestSize>Maximale Kompression</KeitetsuQoL_CompressionLevel_SmallestSize>
+    <KeitetsuQoL_CompressionLevel_SmallestSize_Desc>Spielstände werden kaum kleiner als bei starker Kompression, das Schreiben der Datei dauert aber etwa doppelt so lange. Lohnt sich nur, wenn jedes Megabyte zählt.\n\nGilt für neue Spielstände und für solche, die du im Laden-Fenster komprimierst. Bereits komprimierte Spielstände bleiben, wie sie sind, bis sie neu gespeichert werden.</KeitetsuQoL_CompressionLevel_SmallestSize_Desc>
+    <KeitetsuQoL_SaveCompressed>Komprimiert ({0})\n\nKlicke, um das zu ändern.</KeitetsuQoL_SaveCompressed>
+    <KeitetsuQoL_SaveUncompressed>Nicht komprimiert ({0})\n\nKlicke, um das zu ändern.</KeitetsuQoL_SaveUncompressed>
+    <KeitetsuQoL_CompressSave>Diesen Spielstand komprimieren</KeitetsuQoL_CompressSave>
+    <KeitetsuQoL_DecompressSave>Diesen Spielstand dekomprimieren</KeitetsuQoL_DecompressSave>
+    <KeitetsuQoL_CompressAll>Alle unkomprimierten Spielstände komprimieren ({0})</KeitetsuQoL_CompressAll>
+    <KeitetsuQoL_DecompressAll>Alle komprimierten Spielstände dekomprimieren ({0})</KeitetsuQoL_DecompressAll>
+    <KeitetsuQoL_ConvertingSaves>Spielstände werden umgewandelt</KeitetsuQoL_ConvertingSaves>
+    <KeitetsuQoL_CompressedSaves>Spielstände komprimiert: {0} ({1} → {2})</KeitetsuQoL_CompressedSaves>
+    <KeitetsuQoL_DecompressedSaves>Spielstände dekomprimiert: {0} ({1} → {2})</KeitetsuQoL_DecompressedSaves>
+    <KeitetsuQoL_ConvertFailed>Diese Spielstände konnten nicht umgewandelt werden und sind unverändert: {0}. Einzelheiten stehen im Log.</KeitetsuQoL_ConvertFailed>
 </LanguageData>

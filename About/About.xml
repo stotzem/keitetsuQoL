@@ -17,5 +17,9 @@
     <loadAfter>
         <li>brrainz.harmony</li>
     </loadAfter>
-    <description>Small quality-of-life features bundled into one personal mod. Adds a "Continue" button to the main menu that loads the most recent save. Every feature can be switched off in the mod settings.</description>
+    <description>Small quality-of-life features bundled into one personal mod.
+Adds a "Continue" button to the main menu that loads the most recent save, and compresses saved games.
+
+Before removing the mod, switch the compression off and decompress your saves with the icon in the load dialog: the game cannot load compressed saves without it.
+Every feature can be switched off in the mod settings.</description>
 </ModMetaData>

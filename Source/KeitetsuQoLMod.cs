@@ -1,3 +1,4 @@
+using System.IO.Compression;
 using HarmonyLib;
 using UnityEngine;
 using Verse;
@@ -22,7 +23,22 @@ namespace KeitetsuQoL
             listing.Begin(inRect);
             listing.CheckboxLabeled("KeitetsuQoL_continueButton".Translate(), ref Settings.continueButton,
                 "KeitetsuQoL_continueButton_Desc".Translate());
+            listing.CheckboxLabeled("KeitetsuQoL_saveCompression".Translate(), ref Settings.saveCompression,
+                "KeitetsuQoL_saveCompression_Desc".Translate());
+            CompressionLevelOption(listing, CompressionLevel.Fastest);
+            CompressionLevelOption(listing, CompressionLevel.Optimal);
+            CompressionLevelOption(listing, CompressionLevel.SmallestSize);
             listing.End();
+        }
+
+        private static void CompressionLevelOption(Listing_Standard listing, CompressionLevel level)
+        {
+            string key = "KeitetsuQoL_CompressionLevel_" + level;
+            if (listing.RadioButton(key.Translate(), Settings.saveCompressionLevel == level, 24f,
+                (key + "_Desc").Translate()))
+            {
+                Settings.saveCompressionLevel = level;
+            }
         }
     }
 
